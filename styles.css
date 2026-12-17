@@ -116,4 +116,47 @@ footer{background:#071e26;color:#fff;padding:clamp(4rem,7vw,7rem) clamp(1.25rem,
   }
 }
 
+/* Recent News and Updates */
 
+.news {
+  background: #f5f9fa;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.news h2 {
+  color: #092f3b;
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.news-list {
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 15px;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid #dce5e8;
+}
+
+.news-date {
+  font-weight: 700;
+  color: #126b70;
+}
+
+.news-item p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .news-item {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
