@@ -1,1 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Explore research publications from Tech4All Lab in accessibility, human-computer interaction, assistive technology, and artificial intelligence." />
+  <meta name="theme-color" content="#092f3b" />
 
+  <title>Publications | Tech4All Lab</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">
+    Skip to main content
+  </a>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Tech4All Lab home">
+      <span class="brand-mark" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </span>
+      <span><strong>Tech4All</strong><small>LAB</small></span>
+    </a>
+
+    <button class="menu-button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Open menu</span>
+    </button>
+
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#research">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="people.html">People</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="index.html#join">Join us</a>
+    </nav>
+
+  </header>
+
+  <main id="main">
+
+    <section class="section publications" id="publications">
+
+      <div class="section-label reveal">
+        Selected publications
+      </div>
+
+      <div class="publication-layout">
+
+        <div class="publication-title reveal">
+
+          <h2>Ideas that move the field forward.</h2>
+
+          <a class="text-link"
+             href="https://scholar.google.com/scholar?q=Tamanna+Motahar"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            View Google Scholar
+            <span aria-hidden="true">↗</span>
+
+          </a>
+
+        </div>
+
+        <div class="publication-list" id="publication-list"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer id="contact">
+
+    <div class="footer-main">
+
+      <div>
+
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span><strong>Tech4All</strong><small>LAB</small></span>
+        </a>
+
+        <p>
+          Technology for All Lab<br />
+          School of Computing and Informatics<br />
+          University of Louisiana at Lafayette
+        </p>
+
+      </div>
+
+      <div>
+
+        <h2>Let’s connect.</h2>
+
+        <p>
+          Interested in our research, collaboration,
+          or joining the lab?
+        </p>
+
+        <a class="footer-link"
+           href="https://computing.louisiana.edu/"
+           target="_blank"
+           rel="noreferrer">
+
+          Visit the School of Computing and Informatics
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Tech4All Lab</span>
+      <span>Designed with access in mind.</span>
+    </div>
+
+  </footer>
+
+</body>
+</html>
